@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- KaziScript tab icon: the Ice bubble with the KAZI X mark, without the blurs so it stays clear at 16-32px -->
+  <defs>
+    <radialGradient id="b" cx="50%" cy="100%" r="100%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".45" stop-color="#dde6f2"/>
+      <stop offset="1" stop-color="#9fb0c8"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="32" fill="url(#b)"/>
+  <path transform="translate(13.81 15.02) scale(0.0506)" fill="#141416" stroke="#141416" stroke-width="30" stroke-linejoin="round" d="M611.974 609.231H707V659H592.647L586.96 656.06L359.588 538.854L132.242 656.06L126.554 659H12V609.231H107.227L293.176 370.324L334.372 400.215L210.582 559.243L347.458 488.696L359.613 482.45L508.594 559.243L384.829 400.215L426.025 370.324L611.974 609.231ZM126.554 12L132.242 14.9405L359.588 132.122L586.96 14.9405L592.647 12H707V61.7692H611.974L426.025 300.676L384.829 270.785L508.594 111.733L359.613 188.55L347.458 182.304L210.582 111.733L334.372 270.785L293.176 300.676L107.227 61.7692H12V12H126.554Z"/>
+</svg>
