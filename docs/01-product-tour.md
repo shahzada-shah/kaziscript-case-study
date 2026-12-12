@@ -18,7 +18,7 @@ KaziScript is an agent workspace: chats, projects, agents, routines, memory and 
 
 ## The self-playing demo
 
-![The showcase page](../assets/showcase.jpg)
+![The showcase page](readme/showcase.jpg)
 
 `/showcase` is a scripted run of the real interface for visitors who have no account, such as recruiters and sponsors. It is open before sign-in on the hosted site, and a short trailer of it plays under the sign-in button on the welcome screen.
 
@@ -31,7 +31,7 @@ KaziScript is an agent workspace: chats, projects, agents, routines, memory and 
 
 ## 1. Ask
 
-![Ask](../assets/tour/1-ask.jpg)
+![Ask](readme/1-ask.jpg)
 
 A new chat. The model menu lists each installed model with its job (quick answers, code, agents) and an effort level. **Auto** routes each message on its own: anything that looks like code goes to the code model, and everything else to the quick one.
 
@@ -43,7 +43,7 @@ The reply shows its working ("Worked for 1.6 s · 3 steps"), then the model, tok
 
 ## 2. Scout
 
-![Scout](../assets/tour/2-scout.jpg)
+![Scout](readme/2-scout.jpg)
 
 The daily scout runs as a routine at 7:00 AM. A stage bar (Feeds → Sort → Pick → Links → Report) sits above a live run log that you can filter and set to follow. Numbered picks arrive on the right with their desk, a routing decision and signal bars for confidence.
 
@@ -53,7 +53,7 @@ The daily scout runs as a routine at 7:00 AM. A stage bar (Feeds → Sort → Pi
 
 ## 3. Agents at work
 
-![Agents](../assets/tour/3-agents.jpg)
+![Agents](readme/3-agents.jpg)
 
 Six agents work in parallel, each in its own lane. The desk lead plans the morning, forks the work out, waits on the others (shown as a live `n/5` counter) and joins it back for the final edit. Each agent shows its model, a "Needs you" badge when it is blocked and its context use against a 200k window.
 
@@ -65,7 +65,7 @@ When Fact check finds a figure with no source, it stops and asks. The decision o
 
 ## 4. Group chat
 
-![Group chat](../assets/tour/4-group.jpg)
+![Group chat](readme/4-group.jpg)
 
 `⌘K` opens any chat. A group chat puts several agents in one conversation: the editor tightens the brief, the fact checker flags what it couldn't source and the search agent writes the headline and slug. They answer in turn, and `@` picks who answers next.
 
@@ -75,7 +75,7 @@ When Fact check finds a figure with no source, it stops and asks. The decision o
 
 ## 5. Routines and the morning review
 
-![Routines](../assets/tour/5-routines.jpg)
+![Routines](readme/5-routines.jpg)
 
 Routines are an agent, a prompt and a schedule. They run through macOS `launchd`, so they fire even when the app is closed. The morning screen lists what ran overnight. The memory pass (Dreaming) suggests new house rules, which you keep or skip, and kept rules are written into a plain Markdown vault that opens in Obsidian.
 
@@ -85,7 +85,7 @@ Routines are an agent, a prompt and a schedule. They run through macOS `launchd`
 
 ## 6. Code
 
-![Code](../assets/tour/6-code.jpg)
+![Code](readme/6-code.jpg)
 
 A coding thread fixes a bug in a private git worktree. It shows the diff, runs the repo's own lint, type check, tests and build in the macOS sandbox, then pushes a `kazi/*` branch and opens a pull request. It never pushes to main ([ADR 0007](decisions/0007-agents-never-push-to-main.md)).
 
@@ -95,7 +95,7 @@ A coding thread fixes a bug in a private git worktree. It shows the diff, runs t
 
 ## First run
 
-![First-run model setup](../assets/first-run-setup.jpg)
+![First-run model setup](readme/first-run-setup.jpg)
 
 KaziScript ships with no models. Setup has three steps: install Ollama, choose the models folder and download models suggested for this computer's memory. **Find my models** looks for models the person already has, after one Allow. Nobody gets into the workspace until a local model answers.
 
@@ -105,8 +105,8 @@ KaziScript ships with no models. Setup has three steps: install Ollama, choose t
 
 <table>
 <tr>
-<td width="62%"><img src="../assets/command-palette.jpg" alt="Command palette" /><br/><b>Command palette.</b> <code>⌘K</code> searches chats, actions and prompts, with a gliding highlight and key hints. The app is keyboard first: <code>⌘E</code> refines a rough ask into a structured prompt, <code>⌘I</code> opens the side panel and <code>⌘/</code> lists every shortcut.</td>
-<td width="38%"><img src="../assets/phone.jpg" alt="Phone layout" /><br/><b>Phone.</b> The showcase and the app adapt down to phone width.</td>
+<td width="62%"><img src="readme/command-palette.jpg" alt="Command palette" /><br/><b>Command palette.</b> <code>⌘K</code> searches chats, actions and prompts, with a gliding highlight and key hints. The app is keyboard first: <code>⌘E</code> refines a rough ask into a structured prompt, <code>⌘I</code> opens the side panel and <code>⌘/</code> lists every shortcut.</td>
+<td width="38%"><img src="readme/phone.jpg" alt="Phone layout" /><br/><b>Phone.</b> The showcase and the app adapt down to phone width.</td>
 </tr>
 </table>
 
